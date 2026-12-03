@@ -1,7 +1,11 @@
 # Change Log
 All notable changes to the "scl" extension will be documented in this file.
 
-## [Latest]
+## [0.2.2]
+- Added highlighting for FUNCTION, ORGANIZATION_BLOCK and END_ORGANIZATION_BLOCK.
+- Added matching block keyword highlighting for organization blocks, function blocks, functions and data blocks.
+
+## [0.2.1]
 - Added DTL and ENO to datatypes
 - Added highlighting of some more key words
 - Added highlighting of some functions
