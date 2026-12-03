@@ -141,7 +141,7 @@ function getDocumentStructure(document) {
 
 function activate(context) {
   const provider = vscode.languages.registerDocumentHighlightProvider(
-    { language: "siemensscl" },
+    [{ language: "siemensscl" }, { language: "step7-scl" }],
     {
       provideDocumentHighlights(document, position) {
         const wordRange = document.getWordRangeAtPosition(

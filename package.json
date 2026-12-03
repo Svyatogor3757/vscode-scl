@@ -10,7 +10,8 @@
     },
     "main": "./extension.js",
     "activationEvents": [
-        "onLanguage:siemensscl"
+        "onLanguage:siemensscl",
+        "onLanguage:step7-scl"
     ],
     "categories": [
         "Programming Languages"
@@ -48,6 +49,10 @@
             }
         ],
         "snippets": [
+            {
+                "language": "step7-scl",
+                "path": "./snippets/vscode-scl.json"
+            },
             {
                 "language": "siemensscl",
                 "path": "./snippets/vscode-scl.json"

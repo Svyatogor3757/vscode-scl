@@ -2,6 +2,9 @@
 All notable changes to the "scl" extension will be documented in this file.
 
 ## [0.2.2]
+- Updated the README for this fork's installation and editing features; added a Russian README with language navigation.
+- Enabled matching block keyword highlighting and snippets for Step7ProjectExplorer's STEP 7 SCL language, including read-only project views.
+
 - Added highlighting for FUNCTION, ORGANIZATION_BLOCK and END_ORGANIZATION_BLOCK.
 - Added matching block keyword highlighting for organization blocks, function blocks, functions and data blocks.
 
